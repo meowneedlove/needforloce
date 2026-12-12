@@ -1,5 +1,7 @@
 #profile-title: Vless
 #announce: Нажми на ⚡️ и выбери сервер с мин. значением. Не работает - нажми на 🔄. Сервера с раздач, использовать постоянно не рекомендую.
 #profile-update-interval: 1
-vless://2c7ac017-69f9-483d-b59a-362917009b5c@179.254.130.19:2083?security=tls&sni=onecloudstream.com&alpn=http%2F1.1&type=ws&path=%2Fvless-ws&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%231
-vless://2c7ac017-69f9-483d-b59a-362917009b5c@179.254.130.19:2083?security=tls&sni=onecloudstream.com&alpn=http%2F1.1&type=ws&path=%2Fvless-ws&fp=ios#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%232
+vless://ed809ef1-338d-4355-b9e8-2de0e522202f@170.114.45.239:2095?security=none&sni=render.com&type=httpupgrade&host=xn--alspeedtest.net.onlinewebsite24.ir&path=%2F#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B
+vless://c45deb3c-18a7-4fbd-849c-525503c0e2a0@193.233.91.195:443?security=reality&sni=tiktokv.com&pbk=fNIKVsQiPCZ6U78-7lI17AltVqoLrNbw6hv3nLL0o1A&sid=96b9de8f&type=grpc&serviceName=grpc&mode=gun&encryption=none&fp=firefox#%F0%9F%87%B7%F0%9F%87%BA%20%D0%9E%D0%B1%D1%85%D0%BE%D0%B4%20%D0%B1%D0%B5%D0%BB%D1%8B%D1%85%20%D1%81%D0%BF%D0%B8%D1%81%D0%BA%D0%BE%D0%B2%20%231
+vless://c45deb3c-18a7-4fbd-849c-525503c0e2a0@193.233.91.195:443?security=reality&sni=tiktokv.com&pbk=fNIKVsQiPCZ6U78-7lI17AltVqoLrNbw6hv3nLL0o1A&sid=96b9de8f&type=grpc&serviceName=grpc&mode=gun&encryption=none&fp=qq#%F0%9F%87%B7%F0%9F%87%BA%20%D0%9E%D0%B1%D1%85%D0%BE%D0%B4%20%D0%B1%D0%B5%D0%BB%D1%8B%D1%85%20%D1%81%D0%BF%D0%B8%D1%81%D0%BA%D0%BE%D0%B2%20%232
+vless://c45deb3c-18a7-4fbd-849c-525503c0e2a0@193.233.91.195:443?security=reality&sni=tiktokv.com&pbk=fNIKVsQiPCZ6U78-7lI17AltVqoLrNbw6hv3nLL0o1A&sid=96b9de8f&type=grpc&serviceName=grpc&mode=gun&encryption=none&fp=ios#%F0%9F%87%B7%F0%9F%87%BA%20%D0%9E%D0%B1%D1%85%D0%BE%D0%B4%20%D0%B1%D0%B5%D0%BB%D1%8B%D1%85%20%D1%81%D0%BF%D0%B8%D1%81%D0%BA%D0%BE%D0%B2%20%233
