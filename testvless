@@ -1,5 +1,4 @@
 #profile-title: Vless
 #announce: Нажми на ⚡️ и выбери сервер с мин. значением. Не работает - нажми на 🔄. Сервера с раздач, использовать постоянно не рекомендую.
 #profile-update-interval: 1
-vless://9b8bf9a6-0299-4c9f-ad28-54eaabaa5ce0@3443abt.de26.hopnode.icu:443?encryption=none&security=reality&sni=3443abt.de26.hopnode.icu&fp=firefox&pbk=0EZuykHgHu0kAuY6Pq7bs7cnPtCpX_b8b0ZbNt2mgEc&sid=9ce112b1a9216337&spx=%2F&type=tcp&headerType=none#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90
 vless://14288ba3-e8e7-4287-bd29-992eb1c40958@unpkg.com:443?type=ws&security=tls&sni=ws.holograms.media&fp=chrome&host=ws.holograms.media&path=%2Fws#%F0%9F%8C%90%20Anycast
