@@ -1,4 +1,4 @@
 #profile-title: Vless
 #announce: Нажми на ⚡️ и выбери сервер с мин. значением. Не работает - нажми на 🔄. Сервера с раздач, использовать постоянно не рекомендую.
 #profile-update-interval: 1
-vless://14288ba3-e8e7-4287-bd29-992eb1c40958@unpkg.com:443?type=ws&security=tls&sni=ws.holograms.media&fp=chrome&host=ws.holograms.media&path=%2Fws#%F0%9F%8C%90%20Anycast
+vless://79b28231-8f35-4e74-a853-552ae56dce77@45.15.179.48:443?encryption=none&security=tls&sni=lat1r.klen.team&alpn=http/1.1&fp=firefox&type=ws&host=lat1r.klen.team&path=/assets/chunk/ZWkVxWhrR2jk&packetEncoding=xudp#%F0%9F%87%B1%F0%9F%87%BB%20%D0%9B%D0%B0%D1%82%D0%B2%D0%B8%D1%8F
