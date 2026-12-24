@@ -1,4 +1,6 @@
 #profile-title: Vless
 #announce: Нажми на ⚡️ и выбери сервер с мин. значением. Не работает - нажми на 🔄. Сервера с раздач, использовать постоянно не рекомендую.
 #profile-update-interval: 1
-vless://9b8bf9a6-0299-4c9f-ad28-54eaabaa5ce0@12c3cdg.de26.hopnode.icu:443?encryption=none&security=reality&sni=12c3cdg.de26.hopnode.icu&fp=ios&pbk=Xr53O5CHwwRpe9TFYWKgRwfv5Db5bFiS6SBex7Jk6hg&sid=5ad55809b916f7d2&spx=%2F&type=grpc&mode=gun&authority=&serviceName=446c8bdfd114#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90
+vless://1086ec0f-4a6e-4e65-b3ef-227210e3577e@82.198.12.213:443?security=reality&sni=gta6chats.live&fp=firefox&pbk=-8EUIA8-jt-jAvjv4f21y6ySotJ4MUgxvQhhdn8T4H0&sid=74176a7cf2b145d2&type=xhttp&host=gta6chats.live&path=%2F6f0f04e91c3d%2F073a0e02&mode=packet-up#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90
+vless://559d806f-8143-441f-b785-ae61898ce88b@45.89.107.189:8444?security=tls&sni=fi-233-d49w.tunel-to-russia.site&alpn=h2%2Chttp%2F1.1&fp=firefox&type=xhttp&host=fi-233-d49w.tunel-to-russia.site&path=%2Fxh&mode=auto#%F0%9F%8C%90%20Anycast
+vless://9f55bff9-a22f-47b3-b278-2c1b68491237@e5bbd0t.msk7.quillpoint.pics:443?encryption=none&type=tcp&security=reality&sni=e5bbd0t.msk7.quillpoint.pics&pbk=KSxmhAz4lm6NAJHs8A9RT2Fe2e0jwvwpLkTMPocfwF0&sid=0f82658061a2bf47&fp=firefox&spx=/#%F0%9F%87%AB%F0%9F%87%AE%20%D0%A4%D0%B8%D0%BD%D0%BB%D1%8F%D0%BD%D0%B4%D0%B8%D1%8F
