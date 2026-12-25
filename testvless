@@ -1,6 +1,7 @@
 #profile-title: Vless
 #announce: Нажми на ⚡️ и выбери сервер с мин. значением. Не работает - нажми на 🔄. Сервера с раздач, использовать постоянно не рекомендую.
 #profile-update-interval: 1
-vless://54a84681-99f5-4cff-b42a-832746b0877d@www.price.com.hk:443?type=ws&security=tls&sni=xx.jimobenpao.com&path=%2F&host=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast%20%231
+vless://54a84681-99f5-4cff-b42a-832746b0877d@www.wto.org:443?security=tls&fp=chrome&alpn=http/1.1&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=/#%F0%9F%8C%90%20Anycast%20%231
 vless://54a84681-99f5-4cff-b42a-832746b0877d@www.npmjs.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=xx.jimobenpao.com&insecure=0&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws&ech=cloudflare-ech.com%2Bhttps%3A%2F%2F8.8.4.4%2Fdns-query#%F0%9F%8C%90%20Anycast%20%232
-vless://54a84681-99f5-4cff-b42a-832746b0877d@time.is:443?type=ws&security=tls&sni=xx.jimobenpao.com&path=%2F&host=xx.jimobenpao.com&fp=chrome#%F0%9F%8C%90%20Anycast%20%233
+vless://54a84681-99f5-4cff-b42a-832746b0877d@www.price.com.hk:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&type=ws&host=xx.jimobenpao.com&path=%2F&insecure=0#%F0%9F%8C%90%20Anycast%20%233
+vless://9955847f-fa71-4179-8123-1a30c275f51a@www.npmjs.com:8443?type=ws&path=%2F&host=uk.safebridge.ir&security=tls&sni=uk.safebridge.ir&fp=firefox&alpn=http%2F1.1&encryption=none#%F0%9F%8C%90%20Anycast%20%234
