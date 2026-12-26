@@ -2,8 +2,7 @@
 #announce: Нажми на ⚡️ и выбери сервер с мин. значением. Не работает - нажми на 🔄. Сервера с раздач, использовать постоянно не рекомендую.
 #profile-update-interval: 1
 vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.134.117:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=edge&type=ws&host=xx.jimobenpao.com&path=%2F&alpn=http%2F1.1#%F0%9F%8C%90%20Anycast%20%231
-vless://54a84681-99f5-4cff-b42a-832746b0877d@www.npmjs.com:443?alpn=http%2F1.1&fp=edge&host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws&encryption=none#%F0%9F%8C%90%20Anycast%20%232
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.134.117:443?type=ws&security=tls&fp=edge&sni=xx.jimobenpao.com&host=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast%20%233
-vless://54a84681-99f5-4cff-b42a-832746b0877d@www.npmjs.com:443?encryption=none&security=tls&type=ws&path=%2F&host=xx.jimobenpao.com&sni=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast%20%234
-vless://54a84681-99f5-4cff-b42a-832746b0877d@www.price.com.hk:443?type=ws&security=tls&sni=xx.jimobenpao.com&path=%2F&host=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast%20%235
-vless://54a84681-99f5-4cff-b42a-832746b0877d@quasarzone.com:443?security=tls&fp=chrome&sni=xx.jimobenpao.com&type=ws&path=%2F&host=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast%20%236
+vless://54a84681-99f5-4cff-b42a-832746b0877d@www.npmjs.com:443?encryption=none&security=tls&type=ws&path=%2F&host=xx.jimobenpao.com&sni=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast%20%232
+vless://54a84681-99f5-4cff-b42a-832746b0877d@www.npmjs.com:443?alpn=http%2F1.1&fp=edge&host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws&encryption=none#%F0%9F%8C%90%20Anycast%20%233
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.134.117:443?type=ws&security=tls&fp=edge&sni=xx.jimobenpao.com&host=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast%20%234
+vless://9955847f-fa71-4179-8123-1a30c275f51a@www.npmjs.com:8443?type=ws&path=%2F&host=uk.safebridge.ir&security=tls&sni=uk.safebridge.ir&fp=firefox&alpn=http%2F1.1&encryption=none#%F0%9F%8C%90%20Anycast%20%235
