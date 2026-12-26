@@ -3,8 +3,7 @@
 #profile-update-interval: 1
 vless://54a84681-99f5-4cff-b42a-832746b0877d@www.npmjs.com:443?encryption=none&security=tls&type=ws&path=%2F&host=xx.jimobenpao.com&sni=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast%20%231
 vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.134.117:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=edge&type=ws&host=xx.jimobenpao.com&path=%2F&alpn=http%2F1.1#%F0%9F%8C%90%20Anycast%20%232
-vless://54a84681-99f5-4cff-b42a-832746b0877d@time.is:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&type=ws&host=xx.jimobenpao.com&path=%2F&insecure=0#%F0%9F%8C%90%20Anycast%20%233
+vless://54a84681-99f5-4cff-b42a-832746b0877d@www.price.com.hk:443?security=tls&fp=chrome&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=/#%F0%9F%8C%90%20Anycast%20%233
 vless://54a84681-99f5-4cff-b42a-832746b0877d@www.npmjs.com:443?alpn=http%2F1.1&fp=edge&host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws&encryption=none#%F0%9F%8C%90%20Anycast%20%234
 vless://54a84681-99f5-4cff-b42a-832746b0877d@icook.tw:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&type=ws&host=xx.jimobenpao.com&path=%2F&insecure=0#%F0%9F%8C%90%20Anycast%20%235
 vless://54a84681-99f5-4cff-b42a-832746b0877d@www.npmjs.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=xx.jimobenpao.com&insecure=0&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws&ech=cloudflare-ech.com%2Bhttps%3A%2F%2F8.8.4.4%2Fdns-query#%F0%9F%8C%90%20%D0%A1%D0%B5%D1%80%D0%B2%D0%B5%D1%80
-vless://e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e@141.98.189.242:443?security=reality&encryption=none&sni=usa28.tcpnet.fun&fp=firefox&pbk=Gnw_P9g5I5CB_B1lyNla2n3DY3RzIz826DSWIK_bkDw&sid=d9a5ad41&type=grpc&serviceName=grpc#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90
