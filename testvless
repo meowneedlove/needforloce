@@ -1,13 +1,9 @@
 #profile-title: Vless
 #announce: Нажми на ⚡️ и выбери сервер с мин. значением. Не работает - нажми на 🔄. Сервера с раздач, использовать постоянно не рекомендую.
 #profile-update-interval: 1
-vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.6.128:443?security=tls&type=xhttp&sni=bc28780a.ferrin.uk&fp=firefox#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B
 vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.134.117:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=edge&type=ws&host=xx.jimobenpao.com&path=%2F&alpn=http%2F1.1#%F0%9F%8C%90%20Anycast%20%231
-vless://54a84681-99f5-4cff-b42a-832746b0877d@www.npmjs.com:443?encryption=none&security=tls&type=ws&path=%2F&host=xx.jimobenpao.com&sni=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast%20%232
+vless://54a84681-99f5-4cff-b42a-832746b0877d@www.npmjs.com:443?alpn=http%2F1.1&fp=edge&host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws&encryption=none#%F0%9F%8C%90%20Anycast%20%232
 vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.134.117:443?type=ws&security=tls&fp=edge&sni=xx.jimobenpao.com&host=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast%20%233
-vless://54a84681-99f5-4cff-b42a-832746b0877d@quasarzone.com:443?security=tls&type=ws&path=%2F&host=xx.jimobenpao.com&packetEncoding=none&alpn=http%2F1.1&sni=xx.jimobenpao.com&fp=chrome#%F0%9F%8C%90%20Anycast%20%234
-vless://54a84681-99f5-4cff-b42a-832746b0877d@www.wto.org:443?type=ws&security=tls&sni=xx.jimobenpao.com&alpn=http%2F1.1&path=%2F&host=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast%20%235
-vless://54a84681-99f5-4cff-b42a-832746b0877d@www.npmjs.com:443?alpn=http%2F1.1&fp=edge&host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws&encryption=none#%F0%9F%8C%90%20Anycast%20%236
-vless://54a84681-99f5-4cff-b42a-832746b0877d@www.npmjs.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=xx.jimobenpao.com&insecure=0&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws&ech=cloudflare-ech.com%2Bhttps%3A%2F%2F8.8.4.4%2Fdns-query#%F0%9F%8C%90%20Anycast%20%237
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@136.176.124.7:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90
-vless://13e75cb1-c454-4a38-bbac-27b8a58fe656@154.36.153.151:8443?security=reality&encryption=none&flow=xtls-rprx-vision&sni=www.softbank.jp&fp=firefox&pbk=eLVAr1LEZ0QYpGmtA8GnXXOxQaQVP5y88luM0NuA-xk&sid=276121bacb81bfa0#%F0%9F%87%AF%F0%9F%87%B5%20%D0%AF%D0%BF%D0%BE%D0%BD%D0%B8%D1%8F
+vless://54a84681-99f5-4cff-b42a-832746b0877d@www.npmjs.com:443?encryption=none&security=tls&type=ws&path=%2F&host=xx.jimobenpao.com&sni=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast%20%234
+vless://54a84681-99f5-4cff-b42a-832746b0877d@www.price.com.hk:443?type=ws&security=tls&sni=xx.jimobenpao.com&path=%2F&host=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast%20%235
+vless://54a84681-99f5-4cff-b42a-832746b0877d@quasarzone.com:443?security=tls&fp=chrome&sni=xx.jimobenpao.com&type=ws&path=%2F&host=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast%20%236
