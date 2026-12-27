@@ -1,17 +1,14 @@
 #profile-title: Vless
 #announce: Нажми на ⚡️ и выбери сервер с мин. значением. Не работает - нажми на 🔄. Сервера с раздач, использовать постоянно не рекомендую.
 #profile-update-interval: 1
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.134.117:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=edge&type=ws&host=xx.jimobenpao.com&path=%2F&alpn=http%2F1.1#%F0%9F%8C%90%20Anycast%20%231
-vless://54a84681-99f5-4cff-b42a-832746b0877d@www.hltv.org:443?security=tls&type=ws&path=%2F&host=xx.jimobenpao.com&packetEncoding=none&alpn=http%2F1.1&sni=xx.jimobenpao.com&fp=chrome#%F0%9F%8C%90%20Anycast%20%232
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.134.117:443?alpn=http%2F1.1&host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws#%F0%9F%8C%90%20Anycast%20%233
-vless://9955847f-fa71-4179-8123-1a30c275f51a@www.npmjs.com:8443?type=ws&security=tls&fp=firefox&sni=uk.safebridge.ir&host=uk.safebridge.ir#%F0%9F%8C%90%20Anycast%20%234
-vless://54a84681-99f5-4cff-b42a-832746b0877d@www.npmjs.com:443?encryption=none&security=tls&type=ws&path=%2F&host=xx.jimobenpao.com&sni=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast%20%235
-vless://54a84681-99f5-4cff-b42a-832746b0877d@cu.877774.xyz:443?security=tls&type=ws&path=%2F&host=xx.jimobenpao.com&packetEncoding=none&alpn=http%2F1.1&sni=xx.jimobenpao.com&fp=chrome#%F0%9F%8C%90%20Anycast%20%236
-vless://54a84681-99f5-4cff-b42a-832746b0877d@www.npmjs.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=xx.jimobenpao.com&insecure=0&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws&ech=cloudflare-ech.com%2Bhttps%3A%2F%2F8.8.4.4%2Fdns-query#%F0%9F%8C%90%20Anycast%20%237
-vless://54a84681-99f5-4cff-b42a-832746b0877d@www.npmjs.com:443?alpn=http%2F1.1&fp=edge&host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws&encryption=none#%F0%9F%8C%90%20Anycast%20%238
-vless://54a84681-99f5-4cff-b42a-832746b0877d@www.hltv.org:443?&security=tls&fp=chrome&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=%2F#%F0%9F%8C%90%20Anycast%20%239
-vless://54a84681-99f5-4cff-b42a-832746b0877d@www.price.com.hk:443?security=tls&fp=chrome&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=/#%F0%9F%8C%90%20Anycast%20%2310
-vless://9955847f-fa71-4179-8123-1a30c275f51a@www.npmjs.com:8443?type=ws&path=%2F&host=uk.safebridge.ir&security=tls&sni=uk.safebridge.ir&fp=firefox&alpn=http%2F1.1&encryption=none#%F0%9F%8C%90%20Anycast%20%2311
-vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.134.117:443?type=ws&security=tls&fp=edge&sni=xx.jimobenpao.com&host=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast%20%2312
-vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@bdc5a0t.lt4.h1clayd.click:443?&security=reality&pbk=I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo&sid=0b7a02ad3ef5b4e3&fp=firefox&sni=bdc5a0t.lt4.h1clayd.click&type=tcp&headerType=none&host=bdc5a0t.lt4.h1clayd.click&path=%2F#%F0%9F%87%B1%F0%9F%87%B9%20%D0%9B%D0%B8%D1%82%D0%B2%D0%B0
-vless://a08a6704-b6c0-4893-bdf2-da13f935e58f@185.253.118.245:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.ubuntu.com&fp=chrome&flow=xtls-rprx-vision&sid=cd62f7ddf72a2dcc&pbk=kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw&encryption=none#%F0%9F%87%B8%F0%9F%87%A6%20SA
+vless://54a84681-99f5-4cff-b42a-832746b0877d@www.npmjs.com:443?encryption=none&security=tls&type=ws&path=%2F&host=xx.jimobenpao.com&sni=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast%20%231
+vless://54a84681-99f5-4cff-b42a-832746b0877d@www.price.com.hk:443?security=tls&fp=chrome&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=/#%F0%9F%8C%90%20Anycast%20%232
+vless://9955847f-fa71-4179-8123-1a30c275f51a@www.npmjs.com:8443?type=ws&security=tls&fp=firefox&sni=uk.safebridge.ir&host=uk.safebridge.ir#%F0%9F%8C%90%20Anycast%20%233
+vless://54a84681-99f5-4cff-b42a-832746b0877d@www.hltv.org:443?security=tls&type=ws&path=%2F&host=xx.jimobenpao.com&packetEncoding=none&alpn=http%2F1.1&sni=xx.jimobenpao.com&fp=chrome#%F0%9F%8C%90%20Anycast%20%234
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.134.117:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=edge&type=ws&host=xx.jimobenpao.com&path=%2F&alpn=http%2F1.1#%F0%9F%8C%90%20Anycast%20%235
+vless://54a84681-99f5-4cff-b42a-832746b0877d@www.wto.org:443?security=tls&fp=chrome&sni=xx.jimobenpao.com&type=ws&path=%2F&host=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast%20%236
+vless://9955847f-fa71-4179-8123-1a30c275f51a@www.npmjs.com:8443?type=ws&path=%2F&host=uk.safebridge.ir&security=tls&sni=uk.safebridge.ir&fp=firefox&alpn=http%2F1.1&encryption=none#%F0%9F%8C%90%20Anycast%20%237
+vless://54a84681-99f5-4cff-b42a-832746b0877d@www.npmjs.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=xx.jimobenpao.com&insecure=0&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws&ech=cloudflare-ech.com%2Bhttps%3A%2F%2F8.8.4.4%2Fdns-query#%F0%9F%8C%90%20Anycast%20%238
+vless://54a84681-99f5-4cff-b42a-832746b0877d@www.npmjs.com:443?alpn=http%2F1.1&fp=edge&host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws&encryption=none#%F0%9F%8C%90%20Anycast%20%239
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.134.117:443?alpn=http%2F1.1&host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws#%F0%9F%8C%90%20Anycast%20%2310
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.134.117:443?type=ws&security=tls&fp=edge&sni=xx.jimobenpao.com&host=xx.jimobenpao.com#%F0%9F%8C%90%20Anycast%20%2311
