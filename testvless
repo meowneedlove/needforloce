@@ -1,4 +1,6 @@
 #profile-title: Vless
 #announce: Нажми на ⚡️ и выбери сервер с мин. значением. Не работает - нажми на 🔄. Сервера с раздач, использовать постоянно не рекомендую.
 #profile-update-interval: 1
-vless://add05ce6-327b-49b5-82bd-afb237489d8d@c583a3x.de29.mirabelt.icu:443?type=xhttp&security=reality&encryption=none&sni=c583a3x.de29.mirabelt.icu&fp=firefox&pbk=Vz_i4XB3_CgAK82JBAx1UFdzfzoPeriq0-PUOKiHeB0&sid=7aa45f10fedab390&path=%2F090f0045360a&mode=auto#%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F
+vless://c190fa36-269d-4de8-9a34-79125242f061@202.85.53.7:48826?&fp=chrome&sni=202.85.53.7&type=ws&headerType=none&host=202.85.53.7&path=%2F%3Fed%3D2560#%F0%9F%87%AD%F0%9F%87%B0%20%D0%93%D0%BE%D0%BD%D0%BA%D0%BE%D0%BD%D0%B3%20%231
+vless://c190fa36-269d-4de8-9a34-79125242f061@202.85.53.7:48826?sni=202.85.53.7&type=ws&host=202.85.53.7&path=/?ed=2560fp=chrome#%F0%9F%87%AD%F0%9F%87%B0%20%D0%93%D0%BE%D0%BD%D0%BA%D0%BE%D0%BD%D0%B3%20%232
+vless://a96fc085-d299-48d2-8f1d-e3cb77ed0b69@66.90.90.165:443?encryption=none&security=tls&sni=a96fc085.ferrin.uk&alpn=h2&type=xhttp&path=%2F&host=a96fc085.ferrin.uk&mode=auto&fp=android#%F0%9F%87%B7%F0%9F%87%BA%20%D0%9E%D0%B1%D1%85%D0%BE%D0%B4%20%D0%B1%D0%B5%D0%BB%D1%8B%D1%85%20%D1%81%D0%BF%D0%B8%D1%81%D0%BA%D0%BE%D0%B2
