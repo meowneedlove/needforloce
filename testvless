@@ -1,4 +1,4 @@
 #profile-title: Vless
 #announce: Нажми на ⚡️ и выбери сервер с мин. значением. Не работает - нажми на 🔄. Сервера с раздач, использовать постоянно не рекомендую.
 #profile-update-interval: 1
-vless://cc762291-9400-426b-893d-c946555e8686@sub2.veylr.org:8443?type=ws&security=tls&encryption=none&sni=sub2.veylr.org&fp=chrome&alpn=http%2F1.1&path=%2Fapi%2Fv2%2Fupdates&host=veylr.org#%F0%9F%87%A9%F0%9F%87%AA%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D0%B8%D1%8F
+vless://7bfb92ce-640a-409b-b635-ac3ba2b33126@gol.vmagnum.win:8443?flow=xtls-rprx-vision&type=raw&security=tls&sni=api-v2.wezen.stream&alpn=h2&fp=chrome#%F0%9F%87%B7%F0%9F%87%BA%20%D0%9E%D0%B1%D1%85%D0%BE%D0%B4%20%D0%B1%D0%B5%D0%BB%D1%8B%D1%85%20%D1%81%D0%BF%D0%B8%D1%81%D0%BA%D0%BE%D0%B2
