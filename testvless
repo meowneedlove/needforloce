@@ -1,7 +1,5 @@
 #profile-title: Vless
 #announce: Нажми на ⚡️ и выбери сервер с мин. значением. Не работает - нажми на 🔄. Сервера с раздач, использовать постоянно не рекомендую.
 #profile-update-interval: 1
-vless://04fa7947-c1e9-4739-898b-1c5236851277@3.235.159.206:52784?encryption=none&security=reality&sni=wwwqa.microsoft.com&fp=chrome&pbk=TXRffrRQbk-exwQVs4VfI686Hj9-ILd8m5japIazLn8&sid=972f&spx=%2F77d2e1a54494893&type=tcp&headerType=none#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%231
-vless://54cef308-794d-45b7-9886-09ec046dc5bb@191.217.251.59:4443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=pl2.alif-proxy.ru&fp=chrome&pbk=4dXR0TNyyg_4nLJBcnP9htCBAYO0LwVRaZICzBdAgg8&sid=112b9fe2d0fd5089&type=tcp&headerType=none#%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%232
 vless://ef52d135-09a8-4a4d-990b-c63a1df4dda1@185.186.76.37:443?security=reality&encryption=none&pbk=8-DLo66aDgcliFsdGULhe5QYOJf0cG6WpHvRF8i_h2E&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.googletagmanager.com&sid=fcea5dee#%F0%9F%87%A8%F0%9F%87%AD%20%D0%A8%D0%B2%D0%B5%D0%B9%D1%86%D0%B0%D1%80%D0%B8%D1%8F
 vless://d685033d-1bc9-443a-ba10-e4b1ce9c3bd0@178.251.204.22:8443?security=reality&encryption=none&pbk=qTD5n8GkCYcA1bk4iUfstQvpIQKmfkGQB5o5Aq5RDD4&headerType=none&fp=chrome&spx=%2F1e9c9ad108120f0&type=tcp&sni=i.s-microsoft.com&sid=a301b593#%F0%9F%87%AB%F0%9F%87%B7%20%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F
